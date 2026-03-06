@@ -1,0 +1,2 @@
+# Illicit-web-site-identification-in-deep-web-using-Machine-learning-approach
+While the internet offers many benefits, it has also created a hidden space called the dark web. Due to its encrypted and anonymous nature, it is often used for illegal activities such as cybercrime and drug trafficking. This project aims to identify illicit websites on the dark web by monitoring and analyzing suspicious activities
